@@ -44,8 +44,8 @@ def head(title, desc, base="", active=None):
         '{"@context":"https://schema.org","@type":"LocalBusiness",'
         '"name":"SmartiHats","description":"Smart home automation design, install, and support in Sandy Springs and Metro Atlanta. One app for your whole home, local experts, and lifetime support.",'
         '"url":"https://smartihats.com/",'
-        '"email":"hello@smartihats.com",'
-        '"areaServed":[{"@type":"City","name":"Sandy Springs"},{"@type":"City","name":"Atlanta"}],'
+        '"email":"support@smartihats.com",'
+        '"areaServed":[{"@type":"City","name":"Sandy Springs"},{"@type":"City","name":"Marietta"},{"@type":"City","name":"Atlanta"}],'
         '"address":{"@type":"PostalAddress","addressLocality":"Sandy Springs","addressRegion":"GA","addressCountry":"US"},'
         '"priceRange":"$$$",'
         '"slogan":"One app for your whole home — we build it, and we stay in your corner.",'
@@ -106,7 +106,7 @@ def footer(base=""):
           <span>SmartiHats</span>
         </div>
         <p>Smart &amp; Intelligent Home Automation Technology Services, LLC.</p>
-        <p>Serving Sandy Springs &amp; Metro Atlanta. Licensed, insured, and resident on-site for every install.</p>
+        <p>Serving Sandy Springs, Marietta &amp; Metro Atlanta. Licensed, insured, and resident on-site for every install.</p>
       </div>
       <div>
         <h2>Explore</h2>
@@ -122,7 +122,7 @@ def footer(base=""):
         <h2>Get in touch</h2>
         <ul>
           <li><a href="{base}book/">Book a consultation</a></li>
-          <li><a href="mailto:hello@smartihats.com">hello@smartihats.com</a></li>
+          <li><a href="mailto:support@smartihats.com">support@smartihats.com</a></li>
           <li><a href="{base}support/">Support &amp; FAQ</a></li>
         </ul>
       </div>
@@ -149,7 +149,7 @@ def book_form(base="", form_id="booking"):
   <form id="{form_id}" action="https://formspree.io/f/mbggvnql" method="POST" data-client-validate>
     <div class="field">
       <label for="{form_id}-name">Full name <span class="req" aria-hidden="true">*</span></label>
-      <input id="{form_id}-name" name="name" type="text" required autocomplete="name" placeholder="Gerald V.">
+      <input id="{form_id}-name" name="name" type="text" required autocomplete="name" placeholder="First Last">
       <span class="hint">First and last name.</span>
     </div>
     <div class="field">
